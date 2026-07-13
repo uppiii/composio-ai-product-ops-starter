@@ -1,0 +1,217 @@
+{
+  "sample_size": 10,
+  "correct": 3,
+  "accuracy": 0.3,
+  "results": [
+    {
+      "id": 16,
+      "app": "LiveAgent",
+      "original": {
+        "auth_methods": [
+          "Other"
+        ],
+        "api_surface": "Unknown or undocumented public API surface",
+        "self_serve": "self-serve with gated features",
+        "buildability": "unclear / needs more research"
+      },
+      "refetched": {
+        "auth_methods": [
+          "Other"
+        ],
+        "api_surface": "Unknown or undocumented public API surface",
+        "self_serve": "self-serve with gated features",
+        "buildability": "unclear / needs more research",
+        "verified": true,
+        "note": ""
+      },
+      "match": true
+    },
+    {
+      "id": 41,
+      "app": "Shopify",
+      "original": {
+        "auth_methods": [
+          "unknown"
+        ],
+        "api_surface": "Unknown or undocumented public API surface",
+        "self_serve": "gated / contact sales",
+        "buildability": "unclear / needs more research"
+      },
+      "refetched": {
+        "auth_methods": [
+          "unknown"
+        ],
+        "api_surface": "GraphQL, Webhooks",
+        "self_serve": "gated / contact sales",
+        "buildability": "likely buildable today",
+        "verified": false,
+        "note": ""
+      },
+      "match": false
+    },
+    {
+      "id": 65,
+      "app": "Supabase",
+      "original": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear"
+      },
+      "refetched": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear",
+        "verified": false,
+        "note": "Could not refetch evidence pages."
+      },
+      "match": false
+    },
+    {
+      "id": 66,
+      "app": "Neo4j",
+      "original": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear"
+      },
+      "refetched": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear",
+        "verified": false,
+        "note": "Could not refetch evidence pages."
+      },
+      "match": false
+    },
+    {
+      "id": 83,
+      "app": "Binance",
+      "original": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear"
+      },
+      "refetched": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear",
+        "verified": false,
+        "note": "Could not refetch evidence pages."
+      },
+      "match": false
+    },
+    {
+      "id": 14,
+      "app": "Front",
+      "original": {
+        "auth_methods": [
+          "unknown"
+        ],
+        "api_surface": "REST, Webhooks",
+        "self_serve": "self-serve with gated features",
+        "buildability": "likely buildable today"
+      },
+      "refetched": {
+        "auth_methods": [
+          "unknown"
+        ],
+        "api_surface": "REST, Webhooks",
+        "self_serve": "self-serve with gated features",
+        "buildability": "likely buildable today",
+        "verified": true,
+        "note": ""
+      },
+      "match": true
+    },
+    {
+      "id": 29,
+      "app": "Aircall",
+      "original": {
+        "auth_methods": [
+          "unknown"
+        ],
+        "api_surface": "Webhooks",
+        "self_serve": "self-serve with gated features",
+        "buildability": "not buildable without partnership"
+      },
+      "refetched": {
+        "auth_methods": [
+          "unknown"
+        ],
+        "api_surface": "Webhooks",
+        "self_serve": "self-serve with gated features",
+        "buildability": "not buildable without partnership",
+        "verified": true,
+        "note": ""
+      },
+      "match": true
+    },
+    {
+      "id": 77,
+      "app": "ClickUp",
+      "original": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear"
+      },
+      "refetched": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear",
+        "verified": false,
+        "note": "Could not refetch evidence pages."
+      },
+      "match": false
+    },
+    {
+      "id": 80,
+      "app": "Harvest",
+      "original": {
+        "auth_methods": [
+          "unknown"
+        ],
+        "api_surface": "Unknown or undocumented public API surface",
+        "self_serve": "unknown",
+        "buildability": "unclear / needs more research"
+      },
+      "refetched": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "api_surface": "Unknown or undocumented public API surface",
+        "self_serve": "unknown",
+        "buildability": "unclear / needs more research",
+        "verified": false,
+        "note": ""
+      },
+      "match": false
+    },
+    {
+      "id": 72,
+      "app": "Airtable",
+      "original": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear"
+      },
+      "refetched": {
+        "auth_methods": [],
+        "api_surface": "unknown",
+        "self_serve": "unknown",
+        "buildability": "unclear",
+        "verified": false,
+        "note": "Could not refetch evidence pages."
+      },
+      "match": false
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+id,category,app,website
+1,CRM and Sales,Salesforce,https://salesforce.com
+2,CRM and Sales,HubSpot,https://hubspot.com
+3,CRM and Sales,Pipedrive,https://pipedrive.com
+4,CRM and Sales,Attio,https://attio.com
+5,CRM and Sales,Twenty,https://twenty.com
+6,CRM and Sales,Podio,https://podio.com
+7,CRM and Sales,Zoho CRM,https://www.zoho.com/crm
+8,CRM and Sales,Close,https://close.com
+9,CRM and Sales,Copper,https://copper.com
+10,CRM and Sales,DealCloud,https://api.docs.dealcloud.com
+
+11,Support and Helpdesk,Zendesk,https://www.zendesk.com
+12,Support and Helpdesk,Intercom,https://www.intercom.com
+13,Support and Helpdesk,Freshdesk,https://www.freshworks.com/freshdesk
+14,Support and Helpdesk,Front,https://front.com
+15,Support and Helpdesk,Pylon,https://usepylon.com
+16,Support and Helpdesk,LiveAgent,https://www.liveagent.com
+17,Support and Helpdesk,Plain,https://www.plain.com
+18,Support and Helpdesk,Help Scout,https://www.helpscout.com
+19,Support and Helpdesk,Gorgias,https://www.gorgias.com
+20,Support and Helpdesk,Gladly,https://www.gladly.ai
+
+21,Communications and Messaging,Slack,https://slack.com
+22,Communications and Messaging,Twilio,https://www.twilio.com
+23,Communications and Messaging,Zoho Cliq,https://www.zoho.com/cliq
+24,Communications and Messaging,Lark,https://open.larksuite.com
+25,Communications and Messaging,Pumble,https://pumble.com
+26,Communications and Messaging,Discord,https://discord.com
+27,Communications and Messaging,Telegram,https://core.telegram.org
+28,Communications and Messaging,WhatsApp Business,https://developers.facebook.com/docs/whatsapp
+29,Communications and Messaging,Aircall,https://aircall.io
+30,Communications and Messaging,Vonage,https://developer.vonage.com
+
+31,Marketing Ads Email Social,Google Ads,https://developers.google.com/google-ads
+32,Marketing Ads Email Social,Meta Ads,https://developers.facebook.com/docs/marketing-apis
+33,Marketing Ads Email Social,LinkedIn Ads,https://learn.microsoft.com/linkedin/marketing
+34,Marketing Ads Email Social,GoHighLevel,https://highlevel.stoplight.io
+35,Marketing Ads Email Social,Mailchimp,https://mailchimp.com/developer
+36,Marketing Ads Email Social,Klaviyo,https://developers.klaviyo.com
+37,Marketing Ads Email Social,Systeme.io,https://systeme.io
+38,Marketing Ads Email Social,Pinterest,https://developers.pinterest.com
+39,Marketing Ads Email Social,Threads,https://developers.facebook.com/docs/threads
+40,Marketing Ads Email Social,SendGrid,https://sendgrid.com
+
+41,Ecommerce,Shopify,https://shopify.dev
+42,Ecommerce,WooCommerce,https://woocommerce.com/document/woocommerce-rest-api
+43,Ecommerce,BigCommerce,https://developer.bigcommerce.com
+44,Ecommerce,Salesforce Commerce Cloud,https://developer.salesforce.com/docs/commerce
+45,Ecommerce,Magento (Adobe Commerce),https://developer.adobe.com/commerce
+46,Ecommerce,Squarespace,https://developers.squarespace.com
+47,Ecommerce,Ecwid,https://api-docs.ecwid.com
+48,Ecommerce,Gumroad,https://gumroad.com/api
+49,Ecommerce,Amazon Selling Partner,https://developer-docs.amazon.com/sp-api
+50,Ecommerce,Fanbasis,https://fanbasis.com
+
+51,Data SEO Scraping,DataForSEO,https://docs.dataforseo.com
+52,Data SEO Scraping,SE Ranking,https://seranking.com/api
+53,Data SEO Scraping,Ahrefs,https://ahrefs.com/api
+54,Data SEO Scraping,MrScraper,https://docs.mrscraper.com
+55,Data SEO Scraping,Apify,https://docs.apify.com
+56,Data SEO Scraping,Firecrawl,https://firecrawl.dev
+57,Data SEO Scraping,Bright Data,https://brightdata.com
+58,Data SEO Scraping,Sherlock,https://github.com/sherlock-project/sherlock
+59,Data SEO Scraping,Waterfall.io,https://waterfall.io
+60,Data SEO Scraping,Clay,https://clay.com
+
+61,Developer Infra Data Platforms,GitHub,https://docs.github.com/rest
+62,Developer Infra Data Platforms,Vercel,https://vercel.com/docs/rest-api
+63,Developer Infra Data Platforms,Netlify,https://docs.netlify.com/api
+64,Developer Infra Data Platforms,Cloudflare,https://developers.cloudflare.com/api
+65,Developer Infra Data Platforms,Supabase,https://supabase.com/docs
+66,Developer Infra Data Platforms,Neo4j,https://neo4j.com/docs/api
+67,Developer Infra Data Platforms,Snowflake,https://docs.snowflake.com
+68,Developer Infra Data Platforms,MongoDB Atlas,https://www.mongodb.com/docs/atlas/api
+69,Developer Infra Data Platforms,Datadog,https://docs.datadoghq.com/api
+70,Developer Infra Data Platforms,Sentry,https://docs.sentry.io/api
+
+71,Productivity Project Management,Notion,https://developers.notion.com
+72,Productivity Project Management,Airtable,https://airtable.com/developers
+73,Productivity Project Management,Linear,https://developers.linear.app
+74,Productivity Project Management,Jira,https://developer.atlassian.com
+75,Productivity Project Management,Asana,https://developers.asana.com
+76,Productivity Project Management,Monday.com,https://developer.monday.com
+77,Productivity Project Management,ClickUp,https://clickup.com/api
+78,Productivity Project Management,Coda,https://coda.io/developers
+79,Productivity Project Management,Smartsheet,https://smartsheet.com/developers
+80,Productivity Project Management,Harvest,https://help.getharvest.com/api-v2
+
+81,Finance Fintech,Stripe,https://stripe.com/docs/api
+82,Finance Fintech,Plaid,https://plaid.com/docs
+83,Finance Fintech,Binance,https://binance-docs.github.io
+84,Finance Fintech,Paygent Connect,https://paygent.com
+85,Finance Fintech,iPayX,https://ipayx.ai/docs
+86,Finance Fintech,QuickBooks,https://developer.intuit.com
+87,Finance Fintech,Xero,https://developer.xero.com
+88,Finance Fintech,Brex,https://developer.brex.com
+89,Finance Fintech,Ramp,https://docs.ramp.com
+90,Finance Fintech,PitchBook,https://pitchbook.com
+
+91,AI Research Media,NotebookLM,https://cloud.google.com/gemini
+92,AI Research Media,Otter AI,https://help.otter.ai
+93,AI Research Media,Fathom,https://fathom.video
+94,AI Research Media,Consensus,https://consensus.app
+95,AI Research Media,Reducto,https://reducto.ai
+96,AI Research Media,Devin,https://docs.devin.ai
+97,AI Research Media,Higgsfield,https://higgsfield.ai
+98,AI Research Media,Mermaid CLI,https://github.com/mermaid-js/mermaid-cli
+99,AI Research Media,YouTube Transcript API,https://transcriptapi.com
+100,AI Research Media,Grain,https://grain.com
